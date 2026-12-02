@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ficha de agente de Kira Hernandes, ocultista investigador do paranormal.">
+    <title>Ficha de Agente - Kira Hernandes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="linha-topo">
+            <button class="menu-botao" id="btn-menu" type="button" aria-label="Abrir ou fechar o menu" aria-expanded="false" aria-controls="menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <h1>Ordem Paranormal</h1>
+            <button class="tema" id="btn-tema" type="button"><span class="tema-icone" aria-hidden="true"><svg class="icone-lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icone-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M19.07 4.93l-2.12 2.12M4.93 4.93l2.12 2.12M19.07 19.07l-2.12-2.12M4.93 19.07l2.12-2.12"/></svg></span></button>
+        </div>
+        <nav>
+            <ul class="menu" id="menu">
+                <li><a href="#sobre">Dossiê</a></li>
+                <li><a href="#atributos">Atributos</a></li>
+                <li><a href="#inventario">Inventário</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="fundo-menu" id="fundo-menu"></div>
+    </header>
+    <main>
+        <section id="sobre" class="secao">
+            <h2>Sobre o Herói</h2>
+            <div class="sobre">
+                <figure class="retrato">
+                    <img src="imagens/kira.png" alt="Kira Hernandes: jovem alto e magro, pardo, de cabelo branco bagunçado e cicatriz na bochecha esquerda, vestindo camisa social branca sob um suéter preto de gola em V e calça escura" width="280" height="375">
+                    <figcaption>Agente Kira Hernandes</figcaption>
+                </figure>
+                <div>
+                    <p id="saudacao" class="saudacao"></p>
+                    <p><strong>Nome:</strong> Kira Hernandes</p>
+                    <p><strong>Classe:</strong> Ocultista</p>
+                    <p><strong>Atributo-chave:</strong> Intelecto</p>
+                    <p><strong>Afinidade:</strong> Conhecimento</p>
+                    <p><strong>Origem:</strong> Policial (detetive da Polícia Civil)</p>
+                    <p><strong>Idade:</strong> 28 anos</p>
+                    <p><strong>Aparência:</strong> alto e magro, pardo, cabelo branco e uma cicatriz na bochecha esquerda.</p>
+                    <h3>História</h3>
+                    <p>
+                        Kira era um dos detetives mais jovens da Polícia Civil e trabalhava na
+                        divisão de desaparecimentos. Ele era conhecido por ser calmo, metódico
+                        e por nunca largar um caso. Por isso vestia sempre camisa social e
+                        suéter preto, como um investigador à paisana.
+                    </p>
+                    <div id="historia-extra" class="colapsavel">
+                        <div>
+                        <p>
+                            Aos 25 anos, ele investigou o <strong>Caso 0417</strong>: sete pessoas
+                            sumiram do mesmo bairro em dois meses. As pistas levaram Kira a um
+                            casarão abandonado, e ele entrou sozinho. Seus colegas o encontraram
+                            três dias depois, caído na calçada em frente ao casarão, com o cabelo todo branco,
+                            uma cicatriz nova no rosto e sem lembrar de nada.
+                        </p>
+                        <p>
+                            Os desaparecidos nunca foram encontrados, e o caso foi arquivado como
+                            "sem solução". Um agente da Ordem leu o relatório, percebeu que aquilo
+                            não era um crime comum e recrutou o detetive. Hoje Kira investiga
+                            ocorrências paranormais usando o que sabe fazer melhor: observar,
+                            ligar os fatos e manter a calma. Ele nunca fala sobre a cicatriz.
+                            Quando alguém pergunta, só ajeita o colarinho e muda de assunto.
+                        </p>
+                        </div>
+                    </div>
+                    <button class="botao secundario" id="btn-historia" type="button" aria-expanded="false" aria-controls="historia-extra">Ver história completa ▾</button>
+                </div>
+            </div>
+        </section>
+        <section id="atributos" class="secao">
+            <h2>Atributos &amp; Habilidades</h2>
+            <h3>Atributos (de 0 a 5)</h3>
+            <figure class="figura-atributos">
+                <img src="imagens/atributos.png" alt="Roda de atributos no layout do Ordem Paranormal: círculo central carimbado com ATRIBUTOS e cinco hexágonos ligados ao centro por raios: Agilidade 1 (AGI, 1d20), Força 0 (FOR, 0d20), Intelecto 4 (INT, 4d20), Presença 3 (PRE, 3d20) e Vigor 2 (VIG, 2d20), cada um com barra de progresso." width="815" height="815">
+            </figure>
+            <p class="nota">
+                Todos os atributos começam em 1 e o jogador distribui 4 pontos. O Kira reduziu a
+                Força para 0 para ganhar 1 ponto extra e ganhou +1 de Intelecto no NEX 20%.
+                Em um teste, rola-se uma quantidade de d20 igual ao atributo e usa-se o melhor resultado.
+            </p>
+            <h3>Condição</h3>
+            <div class="info">
+                <p class="info-topo"><span><i class="fa-solid fa-heart cor-pv"></i> Pontos de Vida (PV)</span> <span class="valor" id="texto-pv">31 / 38</span></p>
+                <div class="barra"><div class="vida" id="barra-pv"></div></div>
+            </div>
+            <div class="info">
+                <p class="info-topo"><span><i class="fa-solid fa-brain cor-san"></i> Sanidade (SAN)</span> <span class="valor" id="texto-sanidade"></span></p>
+                <div class="barra"><div class="sanidade" id="barra-sanidade"></div></div>
+            </div>
+            <div class="info">
+                <p class="info-topo"><span><i class="fa-solid fa-bolt cor-pe"></i> Pontos de Esforço (PE)</span> <span class="valor" id="texto-esforco"></span></p>
+                <div class="barra"><div class="esforco" id="barra-esforco"></div></div>
+            </div>
+            <h3>Experiência</h3>
+            <div class="xp-painel">
+                <p class="xp-nivel">Nível <span id="nivel">1</span> · <span id="titulo-nivel">Recruta</span></p>
+                <div class="info">
+                    <p class="info-topo"><span><i class="fa-solid fa-star cor-xp"></i> Experiência (XP)</span> <span class="valor" id="texto-xp">0 / 100 XP</span></p>
+                    <div class="barra"><div class="xp" id="barra-xp"></div></div>
+                </div>
+                <div class="xp-acao">
+                    <button class="botao" id="btn-xp" type="button">Ganhar XP</button>
+                </div>
+                <p id="msg-xp" class="mensagem" role="status"></p>
+            </div>
+            <h3>Combate</h3>
+            <ul class="status">
+                <li><strong>13</strong> Defesa</li>
+                <li><strong>9 m</strong> Deslocamento</li>
+                <li><strong>0</strong> Proteção</li>
+                <li><strong>13</strong> DT de Rituais</li>
+            </ul>
+            <p class="nota">
+                Defesa = 10 + Agilidade + 2 do poder Patrulha (origem Policial).
+                DT de Rituais = 10 + Presença.
+            </p>
+            <h3>Perícias</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Perícia</th>
+                        <th>Atributo</th>
+                        <th>Bônus</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="grupo"><td colspan="3">Agilidade · rola 1d20</td></tr>
+                    <tr data-pericia="Acrobacia" data-base="0"><td>Acrobacia</td><td>AGI</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Crime" data-base="0"><td>Crime <span class="marca" title="Somente treinada">†</span></td><td>AGI</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Furtividade" data-base="0"><td>Furtividade</td><td>AGI</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Iniciativa" data-base="0"><td>Iniciativa</td><td>AGI</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Pilotagem" data-base="0"><td>Pilotagem <span class="marca" title="Somente treinada">†</span></td><td>AGI</td><td class="bonus">+0</td></tr>
+                    <tr class="treinada" data-pericia="Pontaria" data-base="5" data-combate><td>Pontaria</td><td>AGI</td><td class="bonus">+5</td></tr>
+                    <tr data-pericia="Reflexos" data-base="0"><td>Reflexos</td><td>AGI</td><td class="bonus">+0</td></tr>
+                    <tr class="grupo"><td colspan="3">Força · rola 0d20</td></tr>
+                    <tr data-pericia="Atletismo" data-base="0"><td>Atletismo</td><td>FOR</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Luta" data-base="0" data-combate><td>Luta</td><td>FOR</td><td class="bonus">+0</td></tr>
+                    <tr class="grupo"><td colspan="3">Intelecto · rola 4d20</td></tr>
+                    <tr class="treinada" data-pericia="Atualidades" data-base="5"><td>Atualidades</td><td>INT</td><td class="bonus">+5</td></tr>
+                    <tr class="treinada" data-pericia="Ciências" data-base="5"><td>Ciências <span class="marca" title="Somente treinada">†</span></td><td>INT</td><td class="bonus">+5</td></tr>
+                    <tr class="treinada" data-pericia="Investigação" data-base="10"><td>Investigação</td><td>INT</td><td class="bonus">+10</td></tr>
+                    <tr data-pericia="Medicina" data-base="0"><td>Medicina</td><td>INT</td><td class="bonus">+0</td></tr>
+                    <tr class="treinada" data-pericia="Ocultismo" data-base="10"><td>Ocultismo <span class="marca" title="Somente treinada">†</span></td><td>INT</td><td class="bonus">+10</td></tr>
+                    <tr data-pericia="Profissão" data-base="0"><td>Profissão <span class="marca" title="Somente treinada">†</span></td><td>INT</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Sobrevivência" data-base="0"><td>Sobrevivência</td><td>INT</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Tática" data-base="0"><td>Tática <span class="marca" title="Somente treinada">†</span></td><td>INT</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Tecnologia" data-base="0"><td>Tecnologia <span class="marca" title="Somente treinada">†</span></td><td>INT</td><td class="bonus">+0</td></tr>
+                    <tr class="grupo"><td colspan="3">Presença · rola 3d20</td></tr>
+                    <tr data-pericia="Adestramento" data-base="0"><td>Adestramento <span class="marca" title="Somente treinada">†</span></td><td>PRE</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Artes" data-base="0"><td>Artes <span class="marca" title="Somente treinada">†</span></td><td>PRE</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Diplomacia" data-base="0"><td>Diplomacia</td><td>PRE</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Enganação" data-base="0"><td>Enganação</td><td>PRE</td><td class="bonus">+0</td></tr>
+                    <tr data-pericia="Intimidação" data-base="0"><td>Intimidação</td><td>PRE</td><td class="bonus">+0</td></tr>
+                    <tr class="treinada" data-pericia="Intuição" data-base="5"><td>Intuição</td><td>PRE</td><td class="bonus">+5</td></tr>
+                    <tr class="treinada" data-pericia="Percepção" data-base="5"><td>Percepção</td><td>PRE</td><td class="bonus">+5</td></tr>
+                    <tr data-pericia="Religião" data-base="0"><td>Religião <span class="marca" title="Somente treinada">†</span></td><td>PRE</td><td class="bonus">+0</td></tr>
+                    <tr class="treinada" data-pericia="Vontade" data-base="5"><td>Vontade</td><td>PRE</td><td class="bonus">+5</td></tr>
+                    <tr class="grupo"><td colspan="3">Vigor · rola 2d20</td></tr>
+                    <tr data-pericia="Fortitude" data-base="0"><td>Fortitude</td><td>VIG</td><td class="bonus">+0</td></tr>
+                </tbody>
+            </table>
+            <p class="nota">
+                † Perícia que só pode ser usada se for treinada. As perícias treinadas do Kira
+                estão em destaque, com o bônus somado ao melhor dado do atributo.
+            </p>
+            <h3>Habilidades</h3>
+            <ul>
+                <li><strong>Patrulha</strong> (origem): recebe +2 em Defesa.</li>
+                <li><strong>Faro para Pistas:</strong> pode gastar 1 PE para ter vantagem em um teste de procurar pistas.</li>
+                <li><strong>Feridas Psicológicas:</strong> recebe Sanidade extra a cada 5% de NEX.</li>
+            </ul>
+            <h3>Rituais</h3>
+            <ol>
+                <li><strong>Leitura de Presença</strong> (3 PE): sente se um lugar guarda algo paranormal.</li>
+                <li><strong>Giz de Proteção</strong> (2 PE): traça um círculo que dificulta ataques.</li>
+                <li><strong>Voz do Arquivo</strong> (4 PE): recorda um detalhe de qualquer caso que já leu.</li>
+            </ol>
+        </section>
+        <section id="inventario" class="secao">
+            <h2>Inventário &amp; Conquistas</h2>
+            <h3>Itens</h3>
+            <label class="busca-label" for="busca">Buscar item pelo nome:</label>
+            <input id="busca" class="busca" type="search" placeholder="Ex.: caderno">
+            <div class="filtros" role="group" aria-label="Filtrar por raridade">
+                <button class="filtro ativo" type="button" data-raridade="todas" aria-pressed="true">Todas as raridades</button>
+                <button class="filtro" type="button" data-raridade="comum" aria-pressed="false">Comum</button>
+                <button class="filtro" type="button" data-raridade="raro" aria-pressed="false">Raro</button>
+                <button class="filtro" type="button" data-raridade="lendario" aria-pressed="false">Lendário</button>
+            </div>
+            <p id="contador-itens" class="nota" aria-live="polite"></p>
+            <div class="grade" id="grade-itens"></div>
+            <h3>Conquistas</h3>
+            <div class="grade">
+                <article class="card">
+                    <h4><i class="fa-solid fa-medal"></i> Único Sobrevivente do Caso 0417</h4>
+                    <p class="raridade conquista">Conquista</p>
+                    <p>Voltou do casarão abandonado quando ninguém mais voltou.</p>
+                </article>
+                <article class="card">
+                    <h4><i class="fa-solid fa-star"></i> Primeira Missão Concluída</h4>
+                    <p class="raridade conquista">Conquista</p>
+                    <p>Fechou o primeiro caso paranormal sem nenhuma baixa na equipe.</p>
+                </article>
+                <article class="card">
+                    <h4><i class="fa-solid fa-lock-open"></i> Caso 0417 Reaberto</h4>
+                    <p class="raridade conquista">Conquista</p>
+                    <p>Convenceu a Ordem a reabrir o único caso que ele nunca conseguiu fechar.</p>
+                </article>
+            </div>
+        </section>
+        <section id="contato" class="secao">
+            <h2>Contato com a Guilda</h2>
+            <p>Tem uma ocorrência estranha para investigar? Envie o relatório para a equipe do Kira.</p>
+            <form class="formulario" id="form-guilda" novalidate>
+                <label for="campo_nome">Nome:</label>
+                <input id="campo_nome" name="nome" type="text" placeholder="Digite seu nome" aria-describedby="erro-nome">
+                <p class="erro" id="erro-nome"></p>
+                <label for="campo_email">E-mail:</label>
+                <input id="campo_email" name="email" type="email" placeholder="email@email.com" aria-describedby="erro-email">
+                <p class="erro" id="erro-email"></p>
+                <label for="campo_mensagem">Relatório da ocorrência:</label>
+                <textarea id="campo_mensagem" name="mensagem" rows="5" placeholder="Conte o que aconteceu" aria-describedby="erro-mensagem"></textarea>
+                <p class="erro" id="erro-mensagem"></p>
+                <button class="botao" type="submit">Enviar relatório</button>
+                <p id="status-form" class="mensagem" role="status"></p>
+            </form>
+            <p>Ou encontre a equipe aqui:</p>
+            <p class="redes">
+                <a href="https://discord.com" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i> Discord da Equipe</a>
+                <a href="https://github.com" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+            </p>
+        </section>
+    </main>
+    <footer class="rodape">
+        <p>&copy; 2026 - Kira Hernandes. Ficha feita por fã, sem vínculo oficial com Ordem Paranormal.</p>
+    </footer>
+    <script src="script.js?v=3"></script>
+</body>
+</html>
